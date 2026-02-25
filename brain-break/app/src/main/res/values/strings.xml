@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Brain Break</string>
+    <string name="notification_title">Brain Break is Active</string>
+    <string name="notification_text">Your child\'s learning timer is running 📚</string>
+    <string name="math_challenge_title">Math Time! 🧮</string>
+    <string name="reading_challenge_title">Reading Time! 📚</string>
+    <string name="correct_answer">🎉 Great job!</string>
+    <string name="wrong_answer">😊 Try again, you can do it!</string>
+    <string name="parent_dashboard_title">Parent Dashboard</string>
+    <string name="pin_entry_title">Parent Access</string>
+    <string name="pin_entry_subtitle">Enter your PIN to access settings</string>
+    <string name="service_running">Service is running</string>
+    <string name="service_stopped">Service is stopped</string>
+    <string name="difficulty_easy">Easy</string>
+    <string name="difficulty_medium">Medium</string>
+    <string name="difficulty_hard">Hard</string>
+    <string name="break_interval">Break Interval</string>
+    <string name="minutes">minutes</string>
+    <string name="stats_completed">Challenges Completed</string>
+    <string name="stats_accuracy">Accuracy</string>
+    <string name="change_pin">Change PIN</string>
+    <string name="save_pin">Save PIN</string>
+    <string name="pin_saved">✅ PIN saved successfully!</string>
+    <string name="finished_reading">I finished reading! ✅</string>
+</resources>

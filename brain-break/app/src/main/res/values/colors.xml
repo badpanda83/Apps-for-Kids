@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bright_yellow">#FFD600</color>
+    <color name="bright_orange">#FF6D00</color>
+    <color name="bright_green">#00C853</color>
+    <color name="bright_blue">#2979FF</color>
+    <color name="bright_purple">#AA00FF</color>
+    <color name="soft_pink">#FF4081</color>
+    <color name="light_background">#FFF9C4</color>
+    <color name="dark_text">#1A1A1A</color>
+    <color name="medium_text">#555555</color>
+    <color name="light_green_bg">#E8F5E9</color>
+    <color name="light_purple_bg">#F3E5F5</color>
+</resources>

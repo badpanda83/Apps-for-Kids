@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "title": "The Brave Little Fox",
+    "body": "Once upon a time, in a forest filled with tall oak trees, there lived a little fox named Finn. Finn had bright orange fur and a white-tipped tail that swayed when he walked.\n\nOne sunny morning, Finn heard a soft crying sound near the old oak tree. He crept closer and found a tiny baby bird that had fallen from its nest high above.\n\nFinn looked up at the nest. It was very high, but Finn was a clever fox. He found a fallen branch and leaned it against the tree. Carefully, he climbed up, gripped the tiny bird gently in his paws, and placed it safely back in its nest.\n\nThe mother bird flew back and sang the prettiest song Finn had ever heard. From that day on, the bird family and Finn became the best of friends, and the forest felt a little warmer.",
+    "question": "What did Finn do with the baby bird?",
+    "choices": ["Returned it to its nest", "Kept it as a pet", "Left it on the ground", "Gave it to a friend"],
+    "correctAnswer": 0,
+    "ageRange": [5, 8]
+  },
+  {
+    "id": 2,
+    "title": "The Magic Paintbrush",
+    "body": "Maya loved to draw more than anything. But her family was poor and couldn't afford art supplies. One evening, an old woman gave Maya a worn wooden paintbrush and said, 'Paint with your heart.'\n\nThe next morning, Maya painted a fish on a piece of cardboard. To her amazement, the fish leaped off the page, flipped through the air, and landed in a bucket of water! It was alive!\n\nMaya painted vegetables for hungry neighbors, a warm blanket for a shivering elder, and flowers for the park. She never used the brush for greed—only to help others.\n\nWord spread about the kind girl with the magic brush. But Maya always smiled and said, 'It's not magic. It's just kindness painted real.'",
+    "question": "What did Maya use the magic paintbrush for?",
+    "choices": ["To become rich and famous", "To help others in need", "To win a painting contest", "To decorate her bedroom"],
+    "correctAnswer": 1,
+    "ageRange": [6, 9]
+  },
+  {
+    "id": 3,
+    "title": "The Snail Who Wanted to Race",
+    "body": "Sammy the snail lived in a garden full of fast creatures—dragonflies, rabbits, and even a zippy little mouse. Every day, Sammy watched them race across the garden and wished he could join in.\n\nOne day, a big race was announced. All the animals laughed when Sammy signed up. 'You'll never finish!' they giggled.\n\nBut Sammy had a plan. He practiced every single day, little by little, always moving forward. On race day, the other animals ran so fast they crashed into each other, took wrong turns, and had to stop and rest.\n\nSammy moved slowly, steadily, and carefully. When he finally crossed the finish line—one hour after everyone else—the whole garden cheered. The judge gave him a special medal: 'Most Determined Racer.'\n\nSammy smiled and said, 'Slow and steady still gets there.'",
+    "question": "How did Sammy win the special medal?",
+    "choices": ["By running faster than everyone", "By cheating in the race", "By being determined and not giving up", "By taking a shortcut"],
+    "correctAnswer": 2,
+    "ageRange": [5, 8]
+  },
+  {
+    "id": 4,
+    "title": "Stars in a Jar",
+    "body": "Lily was afraid of the dark. Every night, she would pull her blanket over her head and squeeze her eyes shut.\n\nHer grandpa noticed and one evening said, 'Come with me.' He took her outside and pointed up at the sky. 'Those stars have been shining for billions of years,' he said. 'They travel all that way just to reach your eyes.'\n\nThen Grandpa gave Lily a glass jar with tiny lights inside. 'Your very own stars,' he said, 'to keep beside your bed.'\n\nThat night, Lily placed the jar on her nightstand. The tiny golden lights flickered softly. She wasn't scared anymore—she was curious. She wondered which star was the oldest, which was the farthest, and if anyone out there was looking back.\n\nFrom then on, the dark wasn't scary. It was full of wonder.",
+    "question": "Why was Lily no longer afraid of the dark?",
+    "choices": ["She got a new nightlight", "Her grandpa taught her to see the dark as full of wonder", "She moved to a brighter room", "She started sleeping with her dog"],
+    "correctAnswer": 1,
+    "ageRange": [5, 9]
+  },
+  {
+    "id": 5,
+    "title": "The Robot Who Learned to Laugh",
+    "body": "In a shiny lab at the top of a hill, a scientist built a robot named Bolt. Bolt could solve any math problem, speak twelve languages, and predict the weather. But Bolt never laughed.\n\n'Why don't you ever laugh?' asked the scientist's daughter, Zoe.\n\n'I don't understand jokes,' said Bolt. 'They do not compute.'\n\nZoe decided to teach Bolt. She told knock-knock jokes. She showed him funny cat videos. She even made silly faces. Bolt watched carefully, computed, and then... a small smile appeared on his metal face.\n\n'I see,' said Bolt. 'The funny part is the surprise. Things are funny when they're unexpected.'\n\nZoe laughed. 'Exactly!'\n\nBolt let out a sound like a tin can rattling. It was his laugh—strange, but real. And from that day on, the lab was filled with both data and delight.",
+    "question": "What did Bolt learn from Zoe?",
+    "choices": ["How to solve harder math problems", "How to speak more languages", "How to understand and laugh at jokes", "How to predict earthquakes"],
+    "correctAnswer": 2,
+    "ageRange": [6, 10]
+  },
+  {
+    "id": 6,
+    "title": "The Biggest Snowball",
+    "body": "It had snowed all night, and by morning, the hill behind Leo's house was buried in deep white fluff. Leo had one goal: build the biggest snowball in the neighborhood.\n\nHe started with a small handful. He packed it tight, set it down, and began to roll. As it moved through the snow, it grew bigger and bigger. His arms ached, but he kept going.\n\nWhen it was as tall as a mailbox, other kids came to help. Together they rolled it up the hill. It was so heavy it made tracks in the snow.\n\nAt the top of the hill, Leo looked at what they'd built. It wasn't just a snowball anymore—it was the base of the most magnificent snowman the street had ever seen. They decorated it with sticks, rocks, and a real carrot nose.\n\nThat snowman stood for two whole weeks, greeting everyone who walked by.",
+    "question": "What did Leo and the other kids build together?",
+    "choices": ["A snow fort", "A snowman", "An igloo", "A snowboard ramp"],
+    "correctAnswer": 1,
+    "ageRange": [5, 8]
+  },
+  {
+    "id": 7,
+    "title": "The Island of Lost Things",
+    "body": "Somewhere in the middle of the sea, there is an island where lost things wash up: single socks, forgotten keys, half-finished letters, and one very lonely umbrella.\n\nA girl named Petra discovered this island on a voyage with her father. She waded ashore and looked around in amazement.\n\nIn the pile, she found a red notebook. Inside were drawings of animals—lions, dolphins, parrots—but the names were written in a language she didn't know. Someone had lost their dream journal.\n\nPetra carefully tucked the notebook back in a dry crevice in a rock, safe from the waves. She tied a small blue ribbon to mark it. 'If the person who lost this ever comes back,' she said, 'they'll find it waiting.'\n\nSome things are worth waiting for.",
+    "question": "What did Petra do with the red notebook?",
+    "choices": ["Took it home as a souvenir", "Threw it back in the sea", "Kept it safe in case the owner returned", "Read all the drawings aloud"],
+    "correctAnswer": 2,
+    "ageRange": [7, 10]
+  },
+  {
+    "id": 8,
+    "title": "A Garden for Everyone",
+    "body": "The empty lot on Maple Street was full of weeds and old bottles. Nobody wanted to look at it. But a girl named Rosa had a different idea.\n\nShe asked her neighbors if she could plant a garden there. Most just shrugged. But old Mr. Chen gave her seeds. Mrs. Okafor donated a watering can. The Patel twins helped dig holes.\n\nWeek by week, things grew. Sunflowers towered tall. Tomatoes turned red. Bees buzzed and butterflies danced.\n\nBy summer, everyone on the block was stopping by. People who never spoke began sharing stories over the garden fence. Children chased fireflies near the tomato rows.\n\nThe lot was no longer empty. It was full—full of plants, and full of neighbors who had become friends.",
+    "question": "What did Rosa's garden do for the neighborhood?",
+    "choices": ["Made her very rich", "Brought neighbors together as friends", "Won first prize in a contest", "Attracted wild animals"],
+    "correctAnswer": 1,
+    "ageRange": [6, 9]
+  },
+  {
+    "id": 9,
+    "title": "The Boy Who Talked to Trees",
+    "body": "Everyone thought Oliver was odd. He spent his afternoons in the forest, pressing his ear against tree trunks and whispering to the roots.\n\n'Trees don't talk,' his classmates would say.\n\n'They do,' Oliver insisted. 'Just not with words.'\n\nOliver had read that trees communicate through underground fungus—sending sugar and signals to each other through a vast web scientists called the 'Wood Wide Web.'\n\nOne autumn, a mighty oak in the park fell sick. Oliver noticed the nearby maple's leaves curling in an unusual way. He told the park ranger, who dug down and found a dangerous fungal disease—just in time to stop it spreading.\n\n'How did you know?' the ranger asked.\n\n'The maple told me,' said Oliver with a grin.\n\nFrom then on, no one called Oliver odd. They called him the forest's friend.",
+    "question": "How did Oliver know the oak tree was sick?",
+    "choices": ["The tree spoke to him out loud", "He noticed the nearby maple's leaves curling unusually", "A bird warned him", "He read it in the newspaper"],
+    "correctAnswer": 1,
+    "ageRange": [7, 11]
+  },
+  {
+    "id": 10,
+    "title": "The Cloud Collector",
+    "body": "High in the mountains lived a girl named Anika who collected clouds. Not the big stormy ones—those were too heavy. She collected the small, fluffy ones that drifted past her window in the morning.\n\nShe kept them in glass jars on her windowsill. A pink one from sunrise. A silver one from a foggy Tuesday. A golden one she'd scooped just as the sun set.\n\nWhen visitors came up the mountain and felt sad or worried, Anika would open one jar—just a crack—and let a little cloud drift into the room.\n\n'Breathe it in,' she would say softly. 'It's made of sky.'\n\nNo one could explain why it worked, but somehow it always did. Something about breathing sky-stuff reminded people that their worries were small and the world was wonderfully large.\n\nAnd Anika always made sure to have enough clouds to share.",
+    "question": "What did Anika do with the clouds she collected?",
+    "choices": ["Sold them at a market", "Used them to make rain", "Shared them to help sad visitors feel better", "Entered them in a science fair"],
+    "correctAnswer": 2,
+    "ageRange": [6, 10]
+  },
+  {
+    "id": 11,
+    "title": "Two Best Friends and a Kite",
+    "body": "Mia and Sam had been best friends since kindergarten. One breezy Saturday, they decided to fly a kite on the hill by the school.\n\nBut as soon as the kite lifted off, a gust of wind yanked the string from Sam's hand. They watched helplessly as it sailed over the rooftops.\n\nThey searched for an hour. Then Sam spotted it—tangled in the branches of a tall elm tree. It was too high to reach alone.\n\nMia climbed up first to the lower branches. Sam handed up a long stick. Mia stretched, wobbled, and snagged the kite string. It came free!\n\nThey ran back to the hill, laughing and out of breath. The kite danced high above them in the golden afternoon light.\n\n'It flies better after an adventure,' said Mia.\n\nSam laughed. 'So do we.'",
+    "question": "How did Mia and Sam get the kite down from the tree?",
+    "choices": ["They called the fire department", "Mia climbed up and used a stick to snag the string", "They waited for the wind to blow it down", "They left it and bought a new one"],
+    "correctAnswer": 1,
+    "ageRange": [5, 8]
+  },
+  {
+    "id": 12,
+    "title": "The Explorer's Map",
+    "body": "In a dusty old bookshop, a boy named Theo found a rolled-up map tucked behind a shelf of encyclopedias. It showed a neighborhood very much like his own—except it labeled ordinary places with magical names.\n\nThe park was called 'The Whispering Wood.' The library was 'The Tower of All Stories.' The bakery was 'The House of Warm Spells.' Even his street had a name: 'The Road Where Dreams Begin.'\n\nTheo walked through his neighborhood with the map in his hands. He looked at everything differently. The pigeons outside the bakery became 'the messengers.' The puddle after rain became 'the mirror of the sky.'\n\nHe never did find out who made the map. But he kept it, and whenever things felt dull, he would unfold it and remember: the world is exactly as magical as you believe it to be.",
+    "question": "What did the explorer's map change for Theo?",
+    "choices": ["It led him to buried treasure", "It helped him see his ordinary neighborhood as magical", "It showed him how to find a shortcut to school", "It revealed secret underground tunnels"],
+    "correctAnswer": 1,
+    "ageRange": [7, 11]
+  }
+]
